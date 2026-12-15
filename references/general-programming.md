@@ -6,8 +6,9 @@
 ## 🧩 Classes
 Prefer a class when related operations share state, especially when a function returns nested functions that capture that state. Give each step a named method. Keep standalone calculations as simple functions.
 ***
-## 🔎 Collection Helpers
-Prefer Ruby-style names for helpers that filter collections. Use `select` to name what stays, as in `selectNonEmptyTranscripts()`, and `reject` to name what goes, as in `rejectEmptyTranscripts()`. Follow the language’s usual casing and use its built-in filtering methods.
+## 🔎 Helper Names
+Start every helper function or method name with a verb that describes what it does. Reserve noun phrases for the values it returns.
+Every helper that filters a collection must start with Ruby’s `select` or `reject`. Name what it keeps with `selectNonEmptyTranscripts()` or what it excludes with `rejectEmptyTranscripts()`. A name like `speechSegments()` omits the action. Follow the language’s casing conventions and keep using its built-in filtering methods.
 ***
 ## ❓ Boolean Naming
 All booleans should be prefixed with `is`, `was`, `wants`, `has`, or a similar predicate prefix. This applies to booleans in code and database fields.
