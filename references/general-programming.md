@@ -3,8 +3,11 @@
 1. Always pick the simpler solution requiring less code.
 2. Don't prematurely try to handle all edge cases. Start with the simpler solution and ask the user whether they want to handle specific edge cases before introducing complexity.
 ***
+## 🧩 Classes
+Prefer a class when related operations share state, especially when a function returns nested functions that capture that state. Give each step a named method. Keep standalone calculations as simple functions.
+***
 ## 🔎 Collection Helpers
-Prefer Ruby’s `select` for helpers that return a subset of a collection. Name what they keep, as in `selectNonEmptyTranscripts()`. Use the language’s usual casing and built-in filtering methods.
+Prefer Ruby-style names for helpers that filter collections. Use `select` to name what stays, as in `selectNonEmptyTranscripts()`, and `reject` to name what goes, as in `rejectEmptyTranscripts()`. Follow the language’s usual casing and use its built-in filtering methods.
 ***
 ## ❓ Boolean Naming
 All booleans should be prefixed with `is`, `was`, `wants`, `has`, or a similar predicate prefix. This applies to booleans in code and database fields.
